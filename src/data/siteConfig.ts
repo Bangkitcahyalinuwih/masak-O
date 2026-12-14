@@ -46,15 +46,15 @@ export const siteConfig = {
     },
     crazy8: {
       title: "Crazy 8's & Brainstorming",
-      url: 'https://www.figma.com/board/kiEi7BSYG0TrmwCoJU9thC/portofolio?node-id=2001-384&p=f',
+      url: 'https://www.figma.com/board/kiEi7BSYG0TrmwCoJU9thC/portofolio?node-id=2002-2661&p=f',
     },
     lowFidelity: {
       title: 'Low-Fidelity Sketches & Wireflow',
-      url: 'https://www.figma.com/board/kiEi7BSYG0TrmwCoJU9thC/portofolio?node-id=2002-2661&p=f',
+      url: 'https://www.figma.com/board/kiEi7BSYG0TrmwCoJU9thC/portofolio?node-id=2002-1441&p=f',
     },
     informationArchitecture: {
       title: 'Information Architecture (IA)',
-      url: 'https://www.figma.com/board/kiEi7BSYG0TrmwCoJU9thC/portofolio?node-id=2002-1441&p=f',
+      url: 'https://www.figma.com/board/kiEi7BSYG0TrmwCoJU9thC/portofolio?node-id=2001-384&p=f',
     },
   },
 
