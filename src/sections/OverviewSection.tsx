@@ -6,7 +6,9 @@ export function OverviewSection() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         {/* Centered punchy headline */}
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-bold text-[#D9385A]">Design Goals &amp; Fokus Utama</p>
+          <p className="font-display text-xl font-extrabold tracking-tight text-[#D9385A] sm:text-2xl">
+            Design Goals &amp; Fokus Utama
+          </p>
           <h2 className="mt-2 font-display text-4xl font-extrabold tracking-tight text-[#212529] sm:text-5xl">
             Hemat, Praktis, <span className="text-[#D9385A]">Terpandu.</span>
           </h2>

@@ -94,7 +94,7 @@ export function TextLoopRibbon({
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-label="Masak'O Interactive Prototype — 24 Layar Mobile"
-      className="relative w-full overflow-hidden bg-[#0D0D10] py-4 select-none sm:py-6"
+      className="relative w-full overflow-hidden bg-[#15151B] py-4 select-none sm:py-6"
     >
       <svg
         viewBox="0 0 1440 210"

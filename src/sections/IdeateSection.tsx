@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { AmbientParticles } from '../components/AmbientParticles';
 import { FigCraftCanvasViewer, FigmaBoardEmbed } from '../components/BoardShowcase';
+import { GalaxyBackground } from '../components/GalaxyBackground';
 import { siteConfig } from '../data/siteConfig';
 
 const PALETTE_SWATCHES = [
@@ -17,10 +17,10 @@ export function IdeateSection() {
   return (
     <section
       id="ideate"
-      className="relative overflow-hidden border-t border-white/10 bg-[#0D0D10] py-24 text-white sm:py-32"
+      className="relative overflow-hidden border-t border-white/10 bg-[#15151B] py-24 text-white sm:py-32"
     >
-      {/* Matching React Bits 3D Particles background (same as 01 Empathize) */}
-      <AmbientParticles particleCount={200} spread={10} speed={0.12} moveParticlesOnHover />
+      {/* Matching React Bits Galaxy Starfield Background (same as 01 Empathize) */}
+      <GalaxyBackground density={1.3} speed={14} glowIntensity={0.54} twinkleIntensity={0.34} />
 
       <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-8">
         {/* Section Header — matched to 01 Empathize & 02 Define scale */}

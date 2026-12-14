@@ -5,7 +5,7 @@ export function PrototypeSection() {
   return (
     <section
       id="prototype"
-      className="relative overflow-hidden bg-[#0D0D10] pt-16 pb-24 text-white sm:pt-24 sm:pb-32"
+      className="relative overflow-hidden bg-[#15151B] pt-16 pb-24 text-white sm:pt-24 sm:pb-32"
     >
       {/* Matching Warm Side Rays */}
       <SideRays intensity={0.62} className="-scale-x-100" />
@@ -13,7 +13,7 @@ export function PrototypeSection() {
       {/* Smooth top gradient blend so Side Rays fade in gently below the Text Loop Ribbon with ZERO hard cut */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 right-0 left-0 z-[5] h-44 bg-gradient-to-b from-[#0D0D10] via-[#0D0D10]/75 to-transparent"
+        className="pointer-events-none absolute top-0 right-0 left-0 z-[5] h-44 bg-gradient-to-b from-[#15151B] via-[#15151B]/75 to-transparent"
       />
 
       <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-8">
