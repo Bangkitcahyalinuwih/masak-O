@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-slab: "Roboto Slab", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-berry-100: #FCE8EC;
+  --color-berry-200: #F7C5D0;
+  --color-berry-300: #F096AA;
+  --color-berry-400: #E6607E;
+  --color-berry-500: #D9385A;
+  --color-berry-600: #B82545;
+  --color-berry-700: #911832;
+  --color-berry-800: #690E22;
+  --color-berry-900: #420613;
+
+  --color-herb-100: #EBFBEE;
+  --color-herb-200: #D3F9D8;
+  --color-herb-300: #B2F2BB;
+  --color-herb-400: #8CE99A;
+  --color-herb-500: #69DB7C;
+  --color-herb-600: #51CF66;
+  --color-herb-700: #37B24D;
+  --color-herb-800: #2B8A3E;
+  --color-herb-900: #237032;
+
+  --color-amber-100: #FFF4E6;
+  --color-amber-400: #FFA94D;
+  --color-amber-500: #FD7E14;
+  --color-chili-500: #E03131;
+
+  --color-ink: #212529;
+  --color-surface-dark: #121215;
+  --color-surface-card-dark: #1A1A1F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #212529;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #D9385A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(33, 37, 41, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(33, 37, 41, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-editorial-dots {
+  background-image: radial-gradient(rgba(33, 37, 41, 0.085) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-dark-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Clean hidden scrollbar for inside iPhone emulator */
+.emulator-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.emulator-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes hotspotPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 56, 90, 0.65);
+    opacity: 0.95;
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(217, 56, 90, 0);
+    opacity: 0.75;
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 56, 90, 0);
+    opacity: 0;
+  }
+}
+
+.animate-hotspot-pulse {
+  animation: hotspotPulse 0.95s ease-out forwards;
+}
+
+@keyframes techDashMarch {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+
+.tech-text-dash {
+  animation: techDashMarch 0.9s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .tech-text-dash {
+    animation: none;
+  }
+}
