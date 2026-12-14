@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { ArrowDownRight, Play } from 'lucide-react';
 import { SideRays } from '../components/SideRays';
-import { SwarmCursor } from '../components/SwarmCursor';
+import { SplashCursor } from '../components/SplashCursor';
 
 const SHOWCASE_PHONES = [
   {
@@ -39,11 +39,11 @@ export function HeroSection() {
       ref={heroRef}
       className="relative overflow-hidden bg-[#121215] pt-28 pb-20 text-white sm:pt-36 sm:pb-28"
     >
-      {/* Warm Culinary Side Rays (Option A) */}
-      <SideRays intensity={1} />
+      {/* Warm Culinary Side Rays (toned gently so fluid Splash Cursor shines cleanly) */}
+      <SideRays intensity={0.65} />
 
-      {/* Swarm Cursor — scoped EXCLUSIVELY to Hero */}
-      <SwarmCursor containerRef={heroRef} />
+      {/* React Bits WebGL Fluid Splash Cursor — scoped EXCLUSIVELY to Hero */}
+      <SplashCursor containerRef={heroRef} />
 
       <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-8">
         {/* Clean, minimal Hero copy modeled on Gonceng */}
@@ -71,11 +71,10 @@ export function HeroSection() {
             alat kos, &amp; panduan memasak bersuara.
           </p>
 
-          {/* Swarm-reactive CTAs */}
+          {/* Primary & Secondary CTAs */}
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
             <a
               href="#prototype"
-              data-swarm-target
               className="inline-flex items-center gap-2 rounded-full bg-[#D9385A] px-6 py-3.5 text-sm font-bold text-white shadow-[0_14px_34px_rgba(0,0,0,0.38)] transition-colors hover:bg-[#B82545]"
             >
               <Play className="h-4 w-4 fill-current" />
@@ -83,7 +82,6 @@ export function HeroSection() {
             </a>
             <a
               href="#overview"
-              data-swarm-target
               className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.06] px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:border-white/40 hover:bg-white/12"
             >
               Lihat Studi Kasus
