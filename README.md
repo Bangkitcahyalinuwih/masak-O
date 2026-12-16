@@ -29,6 +29,10 @@ npm run dev
 npm run build
 ```
 
+### Url Public
+
+- **Url Public:** https://masak-o.vercel.app/
+
 ## Kredit & Kontak
 
 - **Kreator:** Bangkit Cahya Linuwih (`254311027`)
